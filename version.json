@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "3.3.0",
+  "versionCode": 15,
+  "versionName": "3.3.1",
   "apkUrl": "https://github.com/drivezone10002-eng/jarvis/releases/latest/download/jarvis.apk",
-  "notes": "Jarvis v3.3.0 — kaam ki list (todo), habit streak, diary, goal, aamdani + bachat report, kadam/neend/workout/wazan tracker, shukrana, udhaar hisaab, flashcard quiz, SIP + compound byaj, bill split, petrol/bijli kharcha, marks percent, geometry, leap year, roman/binary, GCD/LCM, BMR calorie, Punjabi shabd, English vakya, kahani, truth-dare, aaj ka challenge, lucky number/rang. Sab offline chalta hai. (v3.2 ke volume/mute, WhatsApp draft, kharcha, quiz, EMI/GST bhi shaamil.)"
+  "notes": "Jarvis v3.3.1 — camera vision fix (model ab phone par sahi load hoga, HD fail ho to lite auto), Smart Brain fix (naye Gemini models, free-tier grounding dikkat par bina-search jawab, Settings me asli error dikhega). API key aur yaadein update par safe rahengi."
 }
