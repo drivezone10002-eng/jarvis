@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "4.0.0",
-  "apkUrl": "https://muse.ai/files/1561177223745242/1548493570672933/mmtlcnh1f44i60c5ulv6yb8r/jarvis-v400.apk",
-  "notes": "Jarvis v4.0.0 — Naya saaf-suthra black-gold look: chhota header, ek ring wala core, ek hi dock row (Ideas, likho, camera, mic), jawab ek hi jagah (dohra nahi), camera full-screen caption ke saath, settings saaf groups me. Tez bhi: jawab jaldi shuru, mic khamoshi par jaldi samajhta hai, camera pehchaan halki aur smooth, koi blur/particle bojh nahi. Bug fixes: bubble/wake se bulane par mic band nahi hoga, awaaz atke to khud theek, update download verify karke install, 'search par click karo' sahi samjhega, wake word/bubble/keemat/din wale sawaal ab chalte hain. Tumhari Gemini key aur yaadein waise ki waise rahengi."
+  "versionCode": 20,
+  "versionName": "4.0.1",
+  "apkUrl": "https://muse.ai/files/1561177223745242/1471452301720110/sj3pk4nfzb6e2r73zkrx9t9z/jarvis-v401.apk",
+  "notes": "Jarvis v4.0.1 — Mic fix update. v4.0.0 me mic apne aap on/off hota rehta tha, jawab nahi milta tha aur background mic bhi band ho jaata tha — teeno theek kiye. Wake word ab app/bubble ke mic se takrayega nahi, sunne ki setting purani reliable wali wapas, mic atke to khud restart, aur app band karne par bubble mic khud wapas chalu hoga. UI aur baaki sab v4 wala hi hai. Tumhari Gemini key aur yaadein waise ki waise rahengi."
 }
