@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "3.3.1",
+  "versionCode": 16,
+  "versionName": "3.4.0",
   "apkUrl": "https://github.com/drivezone10002-eng/jarvis/releases/latest/download/jarvis-v3.apk",
-  "notes": "Jarvis v3.3.1 — camera vision fix (model ab phone par sahi load hoga, HD fail ho to lite auto), Smart Brain fix (naye Gemini models, free-tier grounding dikkat par bina-search jawab, Settings me asli error dikhega). API key aur yaadein update par safe rahengi."
+  "notes": "Jarvis v3.4.0 — Hamesha suno mic: mic ek baar tap karo, Jarvis bina ruke sunta rahega jab tak tum band na karo (tap ya bolo mic band karo). Background bubble bhi aise hi. Lamba dabao = sirf ek command. Context graph: yaadein, notes, kaam, habits, kharcha sab jodkar jawab. Camera box aur smooth."
 }
