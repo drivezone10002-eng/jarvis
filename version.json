@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "3.5.0",
-  "apkUrl": "https://muse.ai/files/1561177223745242/1663408411412476/kg68lycu127820y78doo9ef5/jarvis-v350.apk",
-  "notes": "Jarvis v3.5.0 — Camera me kisi cheez par tap ya hold karo: gold box select hoga aur poori jaankari panel me milegi (naam Hindi+English, kya hai, kaam, khaas baatein, nayi + condition par andaza keemat). Gaon ki cheezein bhi pehchanta hai: tractor, trolley, rehdi, baingan, fasal, bhains-bakri, hal, rotavator, thresher, handpump. Smart Brain on ho to photo dekh kar condition (jung/purani/taazi) aur Google/Marketplace se purani keemat ka andaza bhi. Marketplace button se asal listings khulengi."
+  "versionCode": 19,
+  "versionName": "4.0.0",
+  "apkUrl": "https://muse.ai/files/1561177223745242/1548493570672933/mmtlcnh1f44i60c5ulv6yb8r/jarvis-v400.apk",
+  "notes": "Jarvis v4.0.0 — Naya saaf-suthra black-gold look: chhota header, ek ring wala core, ek hi dock row (Ideas, likho, camera, mic), jawab ek hi jagah (dohra nahi), camera full-screen caption ke saath, settings saaf groups me. Tez bhi: jawab jaldi shuru, mic khamoshi par jaldi samajhta hai, camera pehchaan halki aur smooth, koi blur/particle bojh nahi. Bug fixes: bubble/wake se bulane par mic band nahi hoga, awaaz atke to khud theek, update download verify karke install, 'search par click karo' sahi samjhega, wake word/bubble/keemat/din wale sawaal ab chalte hain. Tumhari Gemini key aur yaadein waise ki waise rahengi."
 }
