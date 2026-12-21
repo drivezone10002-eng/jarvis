@@ -1,6 +1,6 @@
 {
   "versionCode": 15,
   "versionName": "3.3.1",
-  "apkUrl": "https://github.com/drivezone10002-eng/jarvis/releases/latest/download/jarvis.apk",
+  "apkUrl": "https://github.com/drivezone10002-eng/jarvis/releases/latest/download/jarvis-v3.apk",
   "notes": "Jarvis v3.3.1 — camera vision fix (model ab phone par sahi load hoga, HD fail ho to lite auto), Smart Brain fix (naye Gemini models, free-tier grounding dikkat par bina-search jawab, Settings me asli error dikhega). API key aur yaadein update par safe rahengi."
 }

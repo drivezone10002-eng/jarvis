@@ -7,6 +7,6 @@ Yeh repo Jot ke Jarvis app ke self-update ke liye hai. App yahan se
 download karke install ka option deta hai.
 
 - `version.json` — latest version manifest (versionCode, versionName, apkUrl, notes)
-- Releases — signed APK files (`jarvis.apk`)
+- Releases — signed APK files (`jarvis-v3.apk`)
 
 No secrets here: API keys stay only on the phone.
