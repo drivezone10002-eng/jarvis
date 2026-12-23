@@ -1,6 +1,6 @@
 {
   "versionCode": 20,
   "versionName": "4.0.1",
-  "apkUrl": "https://muse.ai/files/1561177223745242/1471452301720110/sj3pk4nfzb6e2r73zkrx9t9z/jarvis-v401.apk",
+  "apkUrl": "https://muse.ai/files/1561177223745242/29698387203113654/a74lwfearp2jnnnszikkbkig/jarvis-v401.apk",
   "notes": "Jarvis v4.0.1 — Mic fix update. v4.0.0 me mic apne aap on/off hota rehta tha, jawab nahi milta tha aur background mic bhi band ho jaata tha — teeno theek kiye. Wake word ab app/bubble ke mic se takrayega nahi, sunne ki setting purani reliable wali wapas, mic atke to khud restart, aur app band karne par bubble mic khud wapas chalu hoga. UI aur baaki sab v4 wala hi hai. Tumhari Gemini key aur yaadein waise ki waise rahengi."
 }
